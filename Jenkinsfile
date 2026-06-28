@@ -14,7 +14,7 @@ pipeline {
         AWS_REGION  = 'us-east-1'          // your region
         ECR_ACCOUNT = '325879634650'       // your 12-digit AWS account id
         ECR_REPO    = 'cicd-project-3'     // the ECR repository (reused from Project 3)
-        EKS_CLUSTER = 'hilarious-painting-1782585394'       // your EKS cluster name
+        EKS_CLUSTER = 'cicd-cluster'       // your EKS cluster name
         // ----------------------
 
         IMAGE_TAG    = "${BUILD_NUMBER}"
